@@ -1,0 +1,21 @@
+{
+  "name": "capi-assignment",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "mock": "node mock/mock-server.js",
+    "test": "playwright test",
+    "test:api": "playwright test tests/api",
+    "test:web": "playwright test tests/web",
+    "report": "playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11"
+  }
+}
