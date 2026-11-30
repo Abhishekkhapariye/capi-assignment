@@ -1,5 +1,15 @@
 # CAPI Ecosystem — QA Engineer Take-Home Assessment
 
+## Java Project
+
+This repository is implemented in Java 17 using Maven, JUnit 5, Java Playwright, and JDK `HttpServer`.
+
+```bash
+mvn test
+mvn exec:java -Dexec.mainClass=com.microsoft.playwright.CLI -Dexec.args="install --with-deps chromium"
+java -cp target/classes com.capi.mock.MockServer
+```
+
 Complete JavaScript (Node.js + Playwright) automation suite, self-contained mock server, and QA engineering strategy covering all four parts of the assessment.
 
 ---

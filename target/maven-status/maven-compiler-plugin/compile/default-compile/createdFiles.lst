@@ -1,0 +1,4 @@
+com\capi\mock\JsonValue$MinimalJson.class
+com\capi\mock\JsonValue.class
+com\capi\mock\MockServer.class
+com\capi\mock\JsonValue$MinimalJson$Parser.class

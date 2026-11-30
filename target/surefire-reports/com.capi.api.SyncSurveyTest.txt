@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.capi.api.SyncSurveyTest
+-------------------------------------------------------------------------------
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 143.5 s -- in com.capi.api.SyncSurveyTest

@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.capi.web.DynamicFormTest
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.254 s -- in com.capi.web.DynamicFormTest
